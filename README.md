@@ -2,6 +2,8 @@
 
 Welcome to my Github Page. I'm Zollero, living in Hangzhou.
 
+I build [TabPico](https://tabpico.pages.dev/?utm_source=github&utm_medium=referral&utm_campaign=tabpico_guide), a Chrome extension that helps you return to the tab you just left and preview links from other apps in a small window.
+
 ![West Lake](https://view.didistatic.com/static/dcms/457d9ar1iqs2kkosjs5v_5921x2319.jpeg)
 <p align="center"><i>Hangzhou West Lake</i></>
 
